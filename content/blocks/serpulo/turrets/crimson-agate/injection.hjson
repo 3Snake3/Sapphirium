@@ -151,8 +151,8 @@ type: EmptyBulletType
 speed: 0
 lifetime: 1
 damage: 8
-hitEffect: hitSmallColor
-despawnEffect: hitSmallColor
+hitEffect: hitBulletColor
+despawnEffect: hitBulletColor
 hittable: false
 reflectable: false
 absorbable: false
