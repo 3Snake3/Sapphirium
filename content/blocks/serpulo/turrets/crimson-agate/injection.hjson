@@ -158,6 +158,7 @@ reflectable: false
 absorbable: false
 }
 }
+}
 spawnBullets: [
 {
 type: LightningBulletType
