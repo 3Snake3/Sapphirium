@@ -47,8 +47,8 @@ ruby: {
 width: 14
 height: 14
 sprite: "large-orb"
-speed: 1
-lifetime: 270
+speed: 5
+lifetime: 54
 damage: 87
 splashDamage: 167
 splashDamageRadius: 64

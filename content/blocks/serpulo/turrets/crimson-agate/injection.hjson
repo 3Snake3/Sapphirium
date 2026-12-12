@@ -11,7 +11,7 @@ shoot: {
 size: 3
 range: 225
 outlineColor: 1d1d21
-shootSound: none
+shootSound: acceleratorLightning1
 consumes: {
     power: 6
 }
@@ -74,8 +74,6 @@ lifetime: 33
 }
 trailWidth: 1.8
 trailLength: 12
-weaveScale: 6
-weaveMag: 9
 intervalBullets: 3
 bulletInterval: 9
 intervalBullet: {
@@ -88,7 +86,7 @@ lightColor: ff6e6e
 }
 fragBullets: 1
 fragRandomSpread: 0
-hitSound: shootLancer
+hitSound: acceleratorLightning2
 fragBullet: {
 sprite: large-orb
 width: 13
@@ -131,11 +129,9 @@ lifetime: 33
 }
 trailWidth: 1.8
 trailLength: 12
-weaveScale: 3
-weaveMag: 6
 intervalBullets: 1
 sticky: true
-bulletInterval: 9
+bulletInterval: 7
 intervalBullet: {
 type: EmptyBulletType
 speed: 0
@@ -149,16 +145,17 @@ absorbable: false
 fragBullets: 3
 fragSpread: 45
 fragRandomSpread: 0
-despawnSound:shootLancer
+despawnSound: acceleratorLightning2
 fragBullet: {
-type: LaserBulletType
-width: 15
-length: 20
-damage: 7
-hitColor: ff6e6e
-status: active-bloodrage
-colors: [ff6e6e, ff6e6e, ffffff]
-}
+type: EmptyBulletType
+speed: 0
+lifetime: 1
+damage: 8
+hitEffect: hitSmallColor
+despawnEffect: hitSmallColor
+hittable: false
+reflectable: false
+absorbable: false
 }
 }
 spawnBullets: [
