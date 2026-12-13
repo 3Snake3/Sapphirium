@@ -1,0 +1,452 @@
+type: missile
+template: MissileUnitType
+speed: 0
+lifetime: 180
+engineSize: 0
+rotateSpeed: 0
+health: 130
+targetable: false
+hittable: false
+fogRadius: 0 
+flyingLayer: 100
+drawBody: false
+deathSound: none
+parts: [
+{
+type: ShapePart
+sides: 0 
+radius: 10
+circle: true
+layer: 100
+color: ffb380
+x: 0 
+y: 0
+}
+]
+weapons: [
+{
+alwaysShooting: true
+rotate: false
+mirror: false
+x: 0
+y: 0 
+reload: 9
+shootSound: shootFlame
+bullet: {
+width: 8
+height: 14
+speed: 3
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 10
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+spawnBullets: [
+{
+width: 8
+height: 14
+speed: 5
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 15
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+}
+{
+width: 8
+height: 14
+speed: 5
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 20
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+}
+{
+width: 8
+height: 14
+speed: 5
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 25
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+}
+{
+width: 8
+height: 14
+speed: 5
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 30
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+}
+{
+width: 8
+height: 14
+speed: 5
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 35
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+}
+{
+width: 8
+height: 14
+speed: 5
+lifetime: 90
+hittable: false
+reflectable: false
+circleShooter: true
+circleShooterRadius: 40
+velocityScaleRandMax: 4
+lifeScaleRandMax: 4
+trailLength: 8
+trailWidth: 1.8
+trailColor: ffb380 
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: ffb38075
+colorTo: ffb38075
+}
+pierce: true
+pierceBuilding: true 
+status: super-melting
+statusDuration: 300
+}
+]
+}
+}
+{
+shootCone: 360
+mirror: false
+reload: 1
+shootOnDeath: true
+
+bullet: {
+sprite: circle-bullet
+width: 12
+height: 12
+shrinkY: 0
+speed: 0
+lifetime: 1
+damage: 0
+splashDamage: 320
+splashDamageRadius: 40
+splashDamagePierce: true
+
+hitEffect: {
+type: ExplosionEffect
+waveRad: 40
+waveColor: ffb380
+waveLife: 40
+waveStroke: 3
+sparks: 18
+sparkLen: 6
+sparkRad: 40
+sparkStroke: 2.5
+sparkColor: ffb380
+smokes: 18
+smokeSize: 10
+smokeColor: ffb38070
+smokeRad: 40
+lifetime: 80
+}
+
+despawnEffect: {
+type: ExplosionEffect
+waveRad: 40
+waveColor: ffb380
+waveLife: 40
+waveStroke: 3
+sparks: 18
+sparkLen: 6
+sparkRad: 40
+sparkStroke: 2.5
+sparkColor: ffb380
+smokes: 18
+smokeSize: 10
+smokeColor: ffb38070
+smokeRad: 40
+lifetime: 80
+}
+
+collidesTiles: false
+despawnSound: shieldBreak
+status: super-melting
+statusDuration: 300
+
+fragBullets: 1
+fragBullet: {
+type: EmptyBulletType
+speed: 0 
+lifetime: 90
+damage: 0 
+hitEffect: none 
+despawnEffect: none
+collidesTiles: false
+collides: false
+
+intervalBullets: 6
+intervalDelay: 15
+bulletInterval: 30
+
+intervalBullet: {
+type: EmptyBulletType
+speed: 3
+lifetime: 14
+damage: 0
+splashDamage: 80
+splashDamageRadius: 20
+splashDamagePierce: true
+
+hitEffect: {
+type: ExplosionEffect
+waveRad: 20
+waveColor: ffb380
+waveLife: 40
+waveStroke: 3
+sparks: 12
+sparkLen: 6
+sparkRad: 20
+sparkStroke: 2.5
+sparkColor: ffb380
+smokes: 13
+smokeSize: 8
+smokeColor: ffb38070
+smokeRad: 40
+lifetime: 80
+}
+
+despawnEffect: {
+type: ExplosionEffect
+waveRad: 20
+waveColor: ffb380
+waveLife: 40
+waveStroke: 3
+sparks: 12
+sparkLen: 6
+sparkRad: 20
+sparkStroke: 2.5
+sparkColor: ffb380
+smokes: 13
+smokeSize: 8
+smokeColor: ffb38070
+smokeRad: 40
+lifetime: 80
+}
+
+collidesTiles: false
+despawnSound: shieldBreakSmall
+status: super-melting
+statusDuration: 120
+}
+}
+}
+}
+]
