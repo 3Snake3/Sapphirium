@@ -36,6 +36,7 @@ bullet: {
 width: 8
 height: 14
 speed: 3
+damage: 16
 lifetime: 90
 hittable: false
 reflectable: false
@@ -78,6 +79,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -119,6 +122,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -161,6 +166,8 @@ height: 14
 speed: 5
 lifetime: 90
 hittable: false
+damage: 16
+showStats: true
 reflectable: false
 circleShooter: true
 circleShooterRadius: 25
@@ -201,6 +208,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -242,6 +251,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -283,6 +294,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true

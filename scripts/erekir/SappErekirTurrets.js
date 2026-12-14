@@ -758,6 +758,30 @@ const dublicitySpawnBullets = extend(BasicBulletType, {
     intervalBullet: dublicityInterval,
 });
 
+const radianceBlast = extend(BasicBulletType, {
+    
+    damage: 0,
+    splashDamage: 320,
+    splashDamageRadius: 40,
+    status: statuses.superMelting,
+    statusDuration: 300,
+    
+    fragBullets: 1,
+    fragBullet: extend(EmptyBulletType, {
+        damage: 0,
+        
+        intervalBullets: 6,
+        intervalDelay: 15,
+        bulletInterval: 30,
+        intervalBullet: extend(EmptyBulletType, {
+            splashDamage: 80,
+            splashDamageRadius: 20,
+            status: statuses.superMelting,
+            statusDuration: 120,
+        })
+    })
+});
+
 const dublicity = extend(ItemTurret, "dublicity", {
 	setStats() {
         this.super$setStats();
@@ -767,6 +791,10 @@ const dublicity = extend(ItemTurret, "dublicity", {
 });
 
 const radiance = extend(PowerTurret, "radiance", {
+    setStats() {
+        this.super$setStats();
+        this.stats.add(additionally, StatValues.ammo(ObjectMap.of(this, radianceBlast)));
+    },
 	squareSprite: false,
 });
 

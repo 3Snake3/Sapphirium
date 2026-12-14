@@ -7,7 +7,7 @@ carbide/400
 ]
 category: turret
 shootY: 2.5
-reload: 180
+reload: 360
 outlineColor: 2d2f39
 shootSound: shieldBreak
 heatRequirement: 60

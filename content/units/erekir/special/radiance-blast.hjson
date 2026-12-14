@@ -37,6 +37,7 @@ width: 8
 height: 14
 speed: 3
 lifetime: 90
+damage: 16
 hittable: false
 reflectable: false
 circleShooter: true
@@ -78,6 +79,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -119,6 +122,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -160,6 +165,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -201,6 +208,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -242,6 +251,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
@@ -283,6 +294,8 @@ width: 8
 height: 14
 speed: 5
 lifetime: 90
+damage: 16
+showStats: true
 hittable: false
 reflectable: false
 circleShooter: true
