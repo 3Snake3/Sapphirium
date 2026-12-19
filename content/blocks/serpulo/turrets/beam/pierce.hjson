@@ -142,13 +142,237 @@ rotateSpeed: 8
 }
 
 shoot: {
-shots: 5
-shotDelay: 15
+shots: 3
+shotDelay: 30
 }
 shake: 4
 smokeEffect: none
 heatColor: FF8900
-shootSound: shootLancer
+shootSound: explosionObviate
 shootCone: 10
 unitSort: strongest
 cooldownTime: 350
+ammoTypes: {
+globium: {
+sprite: sapphirium-pierce-shell
+width: 16 
+height: 18
+speed: 5
+lifetime: 30 
+accel: 2
+damage: 100
+pierceArmor: true
+pierce: true
+pierceBuilding: true 
+hittable: false
+absorbable: false
+reflectable: false
+trailEffect: [
+            disperseTrail, 
+            {
+                type: ParticleEffect
+                particles: 1
+                length: 0
+                region: sapphirium-double-trail
+                lifetime: 24
+                sizeFrom: 25
+                baseRotation: 90
+                rotWithParent: true
+                sizeTo: 5
+                colorFrom: f2e879
+                colorTo: f2e87900
+            }
+        ]
+        trailRotation: true
+hitEffect: {
+type: ExplosionEffect
+waveRad: 40 
+waveColor: f2e879 
+sparkRad: 42
+sparkLen: 18
+sparkStroke: 2
+sparkColor: f2e879
+sparks: 10
+smokes: 0 
+}
+despawnEffect: {
+type: ExplosionEffect
+waveRad: 40 
+waveColor: f2e879 
+sparkRad: 42
+sparkLen: 18
+sparkStroke: 2
+sparkColor: f2e879
+sparks: 10
+smokes: 0 
+}
+intervalBullets: 6
+bulletInterval: 9 
+intervalBullet: {
+type: LightningBulletType
+damage: 0 
+lightningLength: 6
+lightningColor: f2e879
+}
+
+backColor: f2e879
+hitColor: f2e879
+frontColor: ffffff
+lightning: 6
+lightningLength: 6
+lightningLengthRand: 8
+lightningDamage: 60
+lightningType: {
+type: EmpBulletType
+sprite: circle-bullet
+width: 5
+height: 5
+speed: 0 
+lifetime: 10 
+backColor: f2e879
+frontColor: ffffff
+lightningColor: f2e879
+damage: 7 
+radius: 12
+timeIncrease: 0 
+powerDamageScl: 3
+unitDamageScl: 2
+hitColor: f2e879
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: f2e87975
+colorTo: f2e87975
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: f2e87975
+colorTo: f2e87975
+}
+}
+}
+surge-alloy: {
+sprite: sapphirium-pierce-shell
+width: 16 
+height: 18
+speed: 5
+lifetime: 30 
+accel: 2
+damage: 160
+pierceArmor: true
+pierce: true
+pierceBuilding: true 
+hittable: false
+absorbable: false
+reflectable: false
+trailEffect: [
+            disperseTrail, 
+            {
+                type: ParticleEffect
+                particles: 1
+                length: 0
+                region: sapphirium-double-trail
+                lifetime: 24
+                sizeFrom: 25
+                baseRotation: 90
+                rotWithParent: true
+                sizeTo: 5
+                colorFrom: f2e879
+                colorTo: f2e87900
+            }
+        ]
+        trailRotation: true
+hitEffect: {
+type: ExplosionEffect
+waveRad: 40 
+waveColor: f2e879 
+sparkRad: 42
+sparkLen: 18
+sparkStroke: 2
+sparkColor: f2e879
+sparks: 10
+smokes: 0 
+}
+despawnEffect: {
+type: ExplosionEffect
+waveRad: 40 
+waveColor: f2e879 
+sparkRad: 42
+sparkLen: 18
+sparkStroke: 2
+sparkColor: f2e879
+sparks: 10
+smokes: 0 
+}
+intervalBullets: 6
+bulletInterval: 9 
+intervalBullet: {
+type: LightningBulletType
+damage: 0 
+lightningLength: 6
+lightningColor: f2e879
+}
+
+backColor: f2e879
+hitColor: f2e879
+frontColor: ffffff
+lightning: 6
+lightningLength: 6
+lightningLengthRand: 12
+lightningDamage: 100
+lightningType: {
+type: EmpBulletType
+sprite: circle-bullet
+width: 5
+height: 5
+speed: 0 
+lifetime: 10 
+backColor: f2e879
+frontColor: ffffff
+lightningColor: f2e879
+damage: 18
+radius: 12
+timeIncrease: 0 
+powerDamageScl: 3
+unitDamageScl: 2
+hitColor: f2e879
+hitEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: f2e87975
+colorTo: f2e87975
+}
+despawnEffect: {
+type: WaveEffect
+lifetime: 60
+sizeFrom: 0
+sizeTo: 10
+strokeFrom: 4 
+strokeTo: 0
+interp: circleOut
+colorFrom: f2e87975
+colorTo: f2e87975
+}
+}
+status: overload
+statusDuration: 180
+fragBullets: 3 
+fragLifeMin: 1
+}
+}

@@ -528,7 +528,7 @@ const pierceOverdriveAbility = extend(Ability, {
 const pierceOverdrive = new Seq();
 const pierceOverdriveValue = pierceOverdrive.add(pierceOverdriveAbility);
 
-const globiumLaser = extend(LaserBulletType, {
+/*const globiumLaser = extend(LaserBulletType, {
 	length: 270,
 	colors: [Color.valueOf("f2e87960"), Pal.surge, Color.white],
 	damage: 120,
@@ -725,7 +725,7 @@ const pierceBlow = extend(BasicBulletType, 5, 0, "circle-bullet", {
 		lightningDamage: 12,
 		}),
 	hitShake: 4,
-});
+});*/
 
 const pierce = extend(ItemTurret, "pierce", {
     
@@ -748,10 +748,6 @@ const pierce = extend(ItemTurret, "pierce", {
         }));
     },
 });
-pierce.ammo(
-Items.surgeAlloy, surgeBall,
-items.globium, globiumBall
-);
 pierce.buildType = () => extend(ItemTurret.ItemTurretBuild, pierce, {
     creload : 0,
     updateTile() {
@@ -787,7 +783,7 @@ pierce.buildType = () => extend(ItemTurret.ItemTurretBuild, pierce, {
                 
 			});
 			}
-            if(this.creload == 380){
+            /*if(this.creload == 380){
         	surgeBall.create(this, this.team, this.x, this.y, this.rotation);
             surgeEmpSpark.at(this.x, this.y, this.rotation);
             Sounds.shootLancer.at(this);
@@ -811,7 +807,7 @@ pierce.buildType = () => extend(ItemTurret.ItemTurretBuild, pierce, {
             }
             else if(this.creload >= 590){
             	this.creload = 0;
-            }
+            }*/
             }
             }
             });
