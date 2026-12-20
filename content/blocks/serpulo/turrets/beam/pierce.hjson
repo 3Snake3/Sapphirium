@@ -158,14 +158,14 @@ sprite: sapphirium-pierce-shell
 width: 16 
 height: 18
 speed: 5
-lifetime: 30 
-accel: 2
+lifetime: 40
+accel: 0.08
 damage: 100
-pierceArmor: true
+buildingDamageMultiplier: 0.3
 pierce: true
 pierceBuilding: true 
+pierceCap: 5
 hittable: false
-absorbable: false
 reflectable: false
 trailEffect: [
             disperseTrail, 
@@ -174,7 +174,7 @@ trailEffect: [
                 particles: 1
                 length: 0
                 region: sapphirium-double-trail
-                lifetime: 24
+                lifetime: 60
                 sizeFrom: 25
                 baseRotation: 90
                 rotWithParent: true
@@ -213,6 +213,7 @@ type: LightningBulletType
 damage: 0 
 lightningLength: 6
 lightningColor: f2e879
+showStats: false
 }
 
 backColor: f2e879
@@ -267,12 +268,13 @@ sprite: sapphirium-pierce-shell
 width: 16 
 height: 18
 speed: 5
-lifetime: 30 
-accel: 2
+lifetime: 40
+accel: 0.08
 damage: 160
 pierceArmor: true
 pierce: true
 pierceBuilding: true 
+buildingDamageMultiplier: 0.3
 hittable: false
 absorbable: false
 reflectable: false
@@ -283,7 +285,7 @@ trailEffect: [
                 particles: 1
                 length: 0
                 region: sapphirium-double-trail
-                lifetime: 24
+                lifetime: 60
                 sizeFrom: 25
                 baseRotation: 90
                 rotWithParent: true
@@ -322,6 +324,7 @@ type: LightningBulletType
 damage: 0 
 lightningLength: 6
 lightningColor: f2e879
+showStats: false
 }
 
 backColor: f2e879
@@ -372,7 +375,5 @@ colorTo: f2e87975
 }
 status: overload
 statusDuration: 180
-fragBullets: 3 
-fragLifeMin: 1
 }
 }
