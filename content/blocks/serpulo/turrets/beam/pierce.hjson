@@ -158,8 +158,10 @@ sprite: sapphirium-pierce-shell
 width: 16 
 height: 18
 speed: 5
+shrinkX: 0 
+shrinkY: 0
 lifetime: 40
-accel: 0.08
+accel: 0.12
 damage: 100
 buildingDamageMultiplier: 0.3
 pierce: true
@@ -183,7 +185,8 @@ trailEffect: [
                 colorTo: f2e87900
             }
         ]
-        trailRotation: true
+        trailRotation: true 
+        trailChance: 0.5
 hitEffect: {
 type: ExplosionEffect
 waveRad: 40 
@@ -268,8 +271,10 @@ sprite: sapphirium-pierce-shell
 width: 16 
 height: 18
 speed: 5
+shrinkX: 0 
+shrinkY: 0
 lifetime: 40
-accel: 0.08
+accel: 0.12
 damage: 160
 pierceArmor: true
 pierce: true
@@ -294,7 +299,8 @@ trailEffect: [
                 colorTo: f2e87900
             }
         ]
-        trailRotation: true
+        trailRotation: true 
+        trailChance: 0.5
 hitEffect: {
 type: ExplosionEffect
 waveRad: 40 
